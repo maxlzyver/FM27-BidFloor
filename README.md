@@ -1,5 +1,3 @@
-> **v1.2.0 正在做发布验证，下载入口将在验证后开放。**
-
 # FM27球员查找买卖核武 · BidFloor
 
 [下载 Windows 单文件版](https://github.com/maxlzyver/FM27-BidFloor/releases/latest/download/FM27-BidFloor.exe) · [下载中英文说明和程序](https://github.com/maxlzyver/FM27-BidFloor/releases/latest) · [English](README.en.md)

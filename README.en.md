@@ -1,5 +1,3 @@
-> **Release checks are in progress. Downloads will be available after verification.**
-
 # FM27 BidFloor
 
 [Download the Windows EXE](https://github.com/maxlzyver/FM27-BidFloor/releases/latest/download/FM27-BidFloor.exe) · [Release with both guides](https://github.com/maxlzyver/FM27-BidFloor/releases/latest) · [简体中文](README.md)
